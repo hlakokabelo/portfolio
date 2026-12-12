@@ -1,45 +1,52 @@
+
 export default function About() {
   return (
     <section id="about" className="section">
       <h2 className="section-title">About</h2>
       <p className="section-subtitle">
-        A brief background on where I am and what I'm building toward.
+        A bit about my background, experience, and technical interests.
       </p>
 
       <div className="grid gap-12 md:grid-cols-3">
         <div className="space-y-5 leading-relaxed text-slate-300 md:col-span-2">
           <p>
-            I'm a developer based in Boksburg, South Africa, with an interest in
-            software development, backend systems, cloud technologies, and
-            full-stack web development. I work primarily with React, TypeScript,
-            Node.js, Express, and SQL databases, and I hold the Microsoft
-            Certified: Azure Developer Associate (AZ-204) certification.
+            I'm a Junior Data Engineer at Blu Label Unlimited, based in
+            Boksburg, South Africa. My work and learning focus on data
+            engineering, data pipelines, SQL, Python, and cloud technologies.
+            I'm gaining experience with tools such as Matillion and Snowflake,
+            while building on my background in software development.
           </p>
 
           <p>
-            I've built and deployed several projects, including a Reddit-like
-            social platform, a full-stack URL shortener, a REST API for movie
-            data, and a job-search utility. Working on these projects has meant
-            dealing with frontend and backend development, authentication,
-            databases, testing, APIs, and deployment.
+            My software development background includes building and deploying
+            projects such as a Reddit-like social platform, a full-stack URL
+            shortener, a REST API for movie data, and a job-search utility.
+            I've worked with React, TypeScript, Node.js, Express, databases,
+            authentication, APIs, and application deployment.
           </p>
 
           <p>
-            I previously worked two contracts as a Computer Science Student
-            Assistant at the University of Johannesburg, where I assessed
-            programming practicals, provided feedback, and helped students
-            diagnose problems in their code. That role also made me better at
-            reading code, spotting problems, and explaining technical ideas
-            clearly.
+            I'm also interested in cloud computing and artificial intelligence.
+            I hold Microsoft certifications in Azure Developer Associate
+            (AZ-204), Azure Fundamentals (AZ-900), Azure AI Apps and Agents
+            Developer Associate (AI-103), and Azure AI Fundamentals (AI-901).
+            I've also completed Snowflake's Hands-On Essentials: Data
+            Warehousing Workshop.
           </p>
 
           <p>
-            I'm currently looking for junior opportunities in software
-            development, backend development, full-stack development, cloud, and
-            database-related roles. I'm open to different paths within software
-            and cloud, especially roles where I can put what I've learned into
-            practice, keep improving, and gain experience working on real-world
-            systems.{" "}
+            Previously, I worked two contracts as a Computer Science Student
+            Assistant at the University of Johannesburg, helping students
+            with programming and database concepts, debugging code, and
+            assessing practical assignments. This experience strengthened
+            my technical problem-solving and communication skills.
+          </p>
+
+          <p>
+            I'm interested in the intersection of software engineering,
+            data engineering, cloud computing, and AI. I enjoy understanding
+            how systems work, solving technical problems, and building
+            solutions that turn ideas and data into something useful.
           </p>
         </div>
 
@@ -47,23 +54,24 @@ export default function About() {
           <div className="rounded-lg border border-slate-800 bg-slate-900/40 p-5">
             <p className="mb-2 font-mono text-xs text-accent">Currently</p>
             <p className="text-sm text-slate-300">
-              Building personal projects and expanding my software, cloud, and
-              testing skills.
+              Junior Data Engineer at Blu Label Unlimited, gaining
+              practical experience with data pipelines, Matillion,
+              Snowflake, SQL, and Python.
             </p>
           </div>
 
           <div className="rounded-lg border border-slate-800 bg-slate-900/40 p-5">
             <p className="mb-2 font-mono text-xs text-accent">Focus</p>
             <p className="text-sm text-slate-300">
-              React, TypeScript, Node.js, Express, PostgreSQL, REST APIs, and
-              Azure.
+              Data Engineering, SQL, Python, Snowflake, Matillion,
+              Microsoft Azure, software development, and AI.
             </p>
           </div>
 
           <div className="rounded-lg border border-slate-800 bg-slate-900/40 p-5">
             <p className="mb-2 font-mono text-xs text-accent">Location</p>
             <p className="text-sm text-slate-300">
-              Boksburg, Gauteng · open to on-site, hybrid, and remote roles.
+              Boksburg, Gauteng · South Africa.
             </p>
           </div>
         </div>
