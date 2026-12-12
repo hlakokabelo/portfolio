@@ -1,3 +1,4 @@
+
 export default function Hero() {
   return (
     <section
@@ -6,18 +7,18 @@ export default function Hero() {
     >
       <div className="max-w-4xl text-center">
         <p className="font-mono text-sm text-accent mb-6">
-          Software Developer · Boksburg, South Africa
+          Junior Data Engineer · Software Developer · Boksburg, South Africa
         </p>
 
         <h1 className="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.05] mb-6">
-          I build applications <br />
-          and APIs.
+          I build software <br />
+          and work with data.
         </h1>
 
         <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-          Azure-certified developer building full-stack applications with React,
-          TypeScript, Node.js, Express, PostgreSQL, MongoDB, and Microsoft
-          Azure.
+          Building software, working with data pipelines, and exploring cloud
+          and AI technologies. Experienced with React, TypeScript, Node.js,
+          Python, SQL, Snowflake, Matillion, and Microsoft Azure.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
