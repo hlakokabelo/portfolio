@@ -1,3 +1,4 @@
+
 export type Project = {
   name: string;
   tagline: string;
@@ -11,7 +12,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "Chatterra",
-    tagline: "Reddit-like social platform",
+    tagline: "Full-stack community platform",
     description:
       "A full-stack community platform with Google, GitHub, and email authentication. Supports posts, communities, threaded comments, voting, search, user profiles, and image uploads. Built on Supabase with Row Level Security and database functions to enforce access rules and application logic.",
     stack: [
@@ -82,7 +83,7 @@ export const projects: Project[] = [
     ],
     source: "https://github.com/hlakokabelo/movie-list-api",
     live: "https://movie-list-api-z4dh.onrender.com/api",
-    featured: true,
+    featured: false,
   },
   {
     name: "JobScout",
@@ -108,8 +109,8 @@ export const projects: Project[] = [
       "jsdom",
     ],
     source: "https://github.com/hlakokabelo/Vitest-Practice",
-    featured: true,
     live: "https://vitest-practice-two.vercel.app",
+    featured: false,
   },
   {
     name: "SYNAT Tutors",
