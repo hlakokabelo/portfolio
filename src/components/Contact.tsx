@@ -25,11 +25,11 @@ const links = [
 export default function Contact() {
   return (
     <section id="contact" className="section">
-      <h2 className="section-title">Contact</h2>
+      <h2 className="section-title">Let's Connect</h2>
 
       <p className="section-subtitle">
-        Open to junior software development, cloud, backend, and full-stack
-        opportunities. Available immediately.
+        Open to opportunities in data engineering, software development,
+        backend systems, and cloud technologies. Feel free to reach out.
       </p>
 
       <div className="grid max-w-3xl gap-4 sm:grid-cols-3">
@@ -41,7 +41,7 @@ export default function Contact() {
               key={l.label}
               href={l.href}
               target={l.href.startsWith("http") ? "_blank" : undefined}
-              rel="noreferrer"
+              rel={l.href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="group rounded-lg border border-slate-800 bg-slate-900/30 p-5 transition-colors hover:border-accent/60"
             >
               <div className="mb-4 flex items-center justify-between">
