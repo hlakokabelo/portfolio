@@ -44,7 +44,7 @@ export const certifications: Certification[] = [
     name: "Snowflake Hands-On Essentials: Data Warehousing Workshop",
     issuer: "Snowflake",
     date: "Earned Nov 30, 2026 · No Expiry",
-    credentialId: "670fec3f-60b9-4604-a010-7e60ccd7b617",
+    credentialId: "201987444",
     verifyUrl:
       "https://achieve.snowflake.com/670fec3f-60b9-4604-a010-7e60ccd7b617#acc.2CRkVB4X",
   },
