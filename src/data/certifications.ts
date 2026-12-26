@@ -49,6 +49,14 @@ export const certifications: Certification[] = [
       "https://achieve.snowflake.com/670fec3f-60b9-4604-a010-7e60ccd7b617#acc.2CRkVB4X",
   },
   {
+  name: "Snowflake Hands-On Essentials: Collaboration & Marketplace Workshop",
+  issuer: "Snowflake",
+  date: "Earned Dec 26, 2026 · No Expiry",
+  credentialId: "205333960",
+  verifyUrl:
+    "https://achieve.snowflake.com/f9f35881-fe61-488f-91f1-3818e4d20e52#acc.RPB2KLim",
+},
+  {
     name: "GitHub Foundations (KN-GH900) — Course Completion Badge",
     issuer: "Mecer Inter-Ed",
     date: "Oct 2026",
