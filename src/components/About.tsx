@@ -25,14 +25,14 @@ export default function About() {
             authentication, APIs, and application deployment.
           </p>
 
-          <p>
-            I'm also interested in cloud computing and artificial intelligence.
-            I hold Microsoft certifications in Azure Developer Associate
-            (AZ-204), Azure Fundamentals (AZ-900), Azure AI Apps and Agents
-            Developer Associate (AI-103), and Azure AI Fundamentals (AI-901).
-            I've also completed Snowflake's Hands-On Essentials: Data
-            Warehousing Workshop.
-          </p>
+  <p>
+  I'm also interested in cloud computing, artificial intelligence, and data
+  engineering. I hold Microsoft certifications in Azure Developer Associate
+  (AZ-204), Azure Fundamentals (AZ-900), Azure AI Apps and Agents Developer
+  Associate (AI-103), and Azure AI Fundamentals (AI-901). I've also completed
+  Snowflake's Hands-On Essentials workshops in Data Warehousing and
+  Collaboration & Marketplace.
+</p>
 
           <p>
             Previously, I worked two contracts as a Computer Science Student
